@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================
+       TREND VIBE - Premium Streetwear Fashion
+       Modern, Bold, Dark Theme Website
+       ============================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trend Vibe - India's most bold and stylish streetwear fashion brand. Own The Street with premium urban fashion, accessories, and style.">
+  <meta name="keywords" content="streetwear, fashion, Indian fashion, urban style, trendy clothes, Trend Vibe">
+  <meta name="author" content="Trend Vibe">
+  <title>Trend Vibe | Own The Street - Premium Streetwear Fashion</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       PRELOADER
+       ============================================ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">TREND <span>VIBE</span></div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- ============================================
+       PARTICLE BACKGROUND CANVAS
+       ============================================ -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ============================================
+       CART NOTIFICATION POPUP
+       ============================================ -->
+  <div class="cart-notification" id="cartNotification">
+    <div class="check-icon"><i class="fas fa-check"></i></div>
+    <div class="notification-text">
+      <h4>Added to Cart!</h4>
+      <p>Your item has been added successfully.</p>
+    </div>
+  </div>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo">TREND <span>VIBE</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+        <li><a href="#streetwear" class="nav-link">Streetwear</a></li>
+        <li><a href="#accessories" class="nav-link">Accessories</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div style="display: flex; align-items: center; gap: 20px;">
+        <div class="nav-cart" id="navCart">
+          <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4H6zM3 6h18M16 10a4 4 0 01-8 0" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </div>
+        <div class="nav-hamburger" id="navHamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="dot"></span>
+          New Season 2026
+        </div>
+        <h1 class="hero-title">
+          OWN THE <span class="highlight">STREET</span>
+          <span class="outline">STYLE REDEFINED</span>
+        </h1>
+        <p class="hero-subtitle">
+          India's boldest streetwear brand. Unleash your inner rebel with cutting-edge urban fashion that speaks louder than words.
+        </p>
+        <div class="hero-buttons">
+          <a href="#new-arrivals" class="btn btn-primary" id="heroShopBtn">
+            <span>Shop Now</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#streetwear" class="btn btn-outline">
+            <span>Explore</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero-model.png" alt="Trend Vibe - Streetwear Model wearing premium urban fashion">
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="stat-number">50K+</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">200+</div>
+            <div class="stat-label">Unique Styles</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">4.9</div>
+            <div class="stat-label">Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       MARQUEE SCROLLING TEXT
+       ============================================ -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-text">
+        STREETWEAR <span class="separator"></span> URBAN FASHION <span class="separator"></span> BOLD STYLE <span class="separator"></span> OWN THE STREET <span class="separator"></span> TREND VIBE <span class="separator"></span> LIMITED DROPS <span class="separator"></span> PREMIUM QUALITY <span class="separator"></span>
+      </div>
+      <div class="marquee-text">
+        STREETWEAR <span class="separator"></span> URBAN FASHION <span class="separator"></span> BOLD STYLE <span class="separator"></span> OWN THE STREET <span class="separator"></span> TREND VIBE <span class="separator"></span> LIMITED DROPS <span class="separator"></span> PREMIUM QUALITY <span class="separator"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       NEW ARRIVALS SECTION
+       ============================================ -->
+  <section class="new-arrivals" id="new-arrivals">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Just Dropped</div>
+        <h2 class="section-title">NEW ARRIVALS</h2>
+        <p class="section-subtitle">Fresh drops that'll make the streets stop and stare. Limited edition pieces designed for the bold.</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product Card 1 -->
+        <div class="product-card reveal" style="transition-delay: 0.1s;">
+          <div class="product-card-image">
+            <span class="product-badge new">New</span>
+            <img src="images/new-arrival-1.png" alt="Oversized Graphic Tee - Abstract Art Print">
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart-btn" data-product="Graphic Tee">
+                <i class="fas fa-shopping-bag"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+          <div class="product-card-info">
+            <div class="product-category">T-Shirts</div>
+            <div class="product-name">Oversized Graphic Tee</div>
+            <div class="product-price">
+              <span class="current">₹1,999</span>
+              <span class="old">₹2,999</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Card 2 -->
+        <div class="product-card reveal" style="transition-delay: 0.2s;">
+          <div class="product-card-image">
+            <span class="product-badge hot">Hot</span>
+            <img src="images/new-arrival-2.png" alt="Premium Black Bomber Jacket">
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart-btn" data-product="Bomber Jacket">
+                <i class="fas fa-shopping-bag"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+          <div class="product-card-info">
+            <div class="product-category">Jackets</div>
+            <div class="product-name">Black Bomber Jacket</div>
+            <div class="product-price">
+              <span class="current">₹4,499</span>
+              <span class="old">₹5,999</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Card 3 -->
+        <div class="product-card reveal" style="transition-delay: 0.3s;">
+          <div class="product-card-image">
+            <span class="product-badge sale">Sale</span>
+            <img src="images/streetwear-2.png" alt="Street Style Complete Outfit">
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart-btn" data-product="Street Outfit">
+                <i class="fas fa-shopping-bag"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+          <div class="product-card-info">
+            <div class="product-category">Outfits</div>
+            <div class="product-name">Urban Street Set</div>
+            <div class="product-price">
+              <span class="current">₹3,299</span>
+              <span class="old">₹4,499</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Card 4 -->
+        <div class="product-card reveal" style="transition-delay: 0.4s;">
+          <div class="product-card-image">
+            <span class="product-badge new">New</span>
+            <img src="images/accessories.png" alt="Premium Accessories Collection">
+            <div class="product-actions">
+              <button class="btn btn-primary add-to-cart-btn" data-product="Accessories Set">
+                <i class="fas fa-shopping-bag"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+          <div class="product-card-info">
+            <div class="product-category">Accessories</div>
+            <div class="product-name">Vibe Accessories Kit</div>
+            <div class="product-price">
+              <span class="current">₹1,499</span>
+              <span class="old">₹2,199</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FEATURED PRODUCTS SLIDER
+       ============================================ -->
+  <section class="featured-section" id="featured">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Editor's Pick</div>
+        <h2 class="section-title">FEATURED DROPS</h2>
+        <p class="section-subtitle">Hand-picked by our style curators. These are the pieces that define this season.</p>
+      </div>
+
+      <div class="featured-slider reveal-scale" id="featuredSlider">
+        <div class="slider-track" id="sliderTrack">
+          <!-- Slide 1 -->
+          <div class="slider-slide">
+            <img src="images/hero-model.png" alt="Featured Collection - Premium Streetwear Hoodie">
+            <div class="slide-overlay">
+              <h3>SHADOW HOODIE</h3>
+              <p>Premium oversized hoodie with neon detailing. The ultimate street statement.</p>
+              <a href="#" class="btn btn-primary add-to-cart-btn" data-product="Shadow Hoodie">
+                <i class="fas fa-shopping-bag"></i> Add to Cart — ₹3,499
+              </a>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="slider-slide">
+            <img src="images/streetwear-1.png" alt="Featured Collection - Streetwear Outfit Flat Lay">
+            <div class="slide-overlay">
+              <h3>REBEL KIT</h3>
+              <p>Complete outfit bundle - tee, cargo pants, sneakers and chain. All in one drop.</p>
+              <a href="#" class="btn btn-primary add-to-cart-btn" data-product="Rebel Kit">
+                <i class="fas fa-shopping-bag"></i> Add to Cart — ₹7,999
+              </a>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="slider-slide">
+            <img src="images/streetwear-2.png" alt="Featured Collection - Urban Street Style">
+            <div class="slide-overlay">
+              <h3>NEON NIGHTS</h3>
+              <p>Night-ready street outfit with neon accents. Stand out in every crowd.</p>
+              <a href="#" class="btn btn-primary add-to-cart-btn" data-product="Neon Nights">
+                <i class="fas fa-shopping-bag"></i> Add to Cart — ₹5,299
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="slider-controls reveal">
+        <button class="slider-btn" id="sliderPrev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+        <div class="slider-dots" id="sliderDots">
+          <span class="slider-dot active" data-slide="0"></span>
+          <span class="slider-dot" data-slide="1"></span>
+          <span class="slider-dot" data-slide="2"></span>
+        </div>
+        <button class="slider-btn" id="sliderNext" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       STREETWEAR COLLECTION SECTION
+       ============================================ -->
+  <section class="streetwear" id="streetwear">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Collections</div>
+        <h2 class="section-title">STREETWEAR COLLECTION</h2>
+        <p class="section-subtitle">Bold, raw, unapologetic. Explore our curated collections that define the streets.</p>
+      </div>
+
+      <div class="streetwear-grid">
+        <!-- Large Card -->
+        <div class="streetwear-card large reveal">
+          <img src="images/streetwear-1.png" alt="Streetwear Collection - The Rebel Edit">
+          <div class="card-overlay">
+            <div class="card-tag">Limited Edition</div>
+            <h3>THE REBEL EDIT</h3>
+            <p>An exclusive capsule collection celebrating street culture and individuality. 50 pieces only.</p>
+            <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="streetwear-card reveal-left">
+          <img src="images/new-arrival-1.png" alt="Graphic Oversized Collection">
+          <div class="card-overlay">
+            <div class="card-tag">Graphic Series</div>
+            <h3>OVERSIZED EDIT</h3>
+            <p>Statement tees with bold graphics. Express yourself.</p>
+            <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="streetwear-card reveal-right">
+          <img src="images/new-arrival-2.png" alt="Dark Academia Streetwear Collection">
+          <div class="card-overlay">
+            <div class="card-tag">Dark Academia</div>
+            <h3>NOIR SERIES</h3>
+            <p>All-black everything. Premium dark aesthetic pieces.</p>
+            <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ACCESSORIES SECTION
+       ============================================ -->
+  <section class="accessories" id="accessories">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Complete Your Look</div>
+        <h2 class="section-title">ACCESSORIES</h2>
+        <p class="section-subtitle">The finishing touches that elevate your fit from street to elite.</p>
+      </div>
+
+      <div class="accessories-showcase">
+        <!-- Accessory 1 -->
+        <div class="accessory-item reveal" style="transition-delay: 0.1s;">
+          <div class="accessory-icon">🕶️</div>
+          <h4>Shadow Shades</h4>
+          <p>Matte black UV-protected sunglasses with bold angular frames.</p>
+          <div class="price">₹1,299</div>
+          <button class="btn btn-glow add-to-cart-btn" data-product="Shadow Shades" style="margin-top: 16px; width: 100%; font-size: 0.7rem; padding: 12px;">
+            <i class="fas fa-plus"></i> Add to Cart
+          </button>
+        </div>
+
+        <!-- Accessory 2 -->
+        <div class="accessory-item reveal" style="transition-delay: 0.2s;">
+          <div class="accessory-icon">⛓️</div>
+          <h4>Silver Chain</h4>
+          <p>Heavy-duty silver plated Cuban link chain. 22-inch premium finish.</p>
+          <div class="price">₹899</div>
+          <button class="btn btn-glow add-to-cart-btn" data-product="Silver Chain" style="margin-top: 16px; width: 100%; font-size: 0.7rem; padding: 12px;">
+            <i class="fas fa-plus"></i> Add to Cart
+          </button>
+        </div>
+
+        <!-- Accessory 3 -->
+        <div class="accessory-item reveal" style="transition-delay: 0.3s;">
+          <div class="accessory-icon">🧢</div>
+          <h4>Vibe Cap</h4>
+          <p>Embroidered snapback cap with Trend Vibe logo. Adjustable fit.</p>
+          <div class="price">₹699</div>
+          <button class="btn btn-glow add-to-cart-btn" data-product="Vibe Cap" style="margin-top: 16px; width: 100%; font-size: 0.7rem; padding: 12px;">
+            <i class="fas fa-plus"></i> Add to Cart
+          </button>
+        </div>
+
+        <!-- Accessory 4 -->
+        <div class="accessory-item reveal" style="transition-delay: 0.4s;">
+          <div class="accessory-icon">👛</div>
+          <h4>Leather Wallet</h4>
+          <p>Slim profile genuine leather wallet with RFID blocking technology.</p>
+          <div class="price">₹1,499</div>
+          <button class="btn btn-glow add-to-cart-btn" data-product="Leather Wallet" style="margin-top: 16px; width: 100%; font-size: 0.7rem; padding: 12px;">
+            <i class="fas fa-plus"></i> Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       ============================================ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-image-wrapper reveal-left">
+        <img src="images/streetwear-2.png" alt="About Trend Vibe - Bold Indian Streetwear Community">
+        <div class="experience-badge">
+          <div class="number">5+</div>
+          <div class="label">Years of<br>Street Style</div>
+        </div>
+      </div>
+      <div class="about-content reveal-right">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">THE TREND VIBE<br>MOVEMENT</h2>
+        <p class="about-text">
+          Born on the streets of India, Trend Vibe isn't just a brand — it's a movement. We believe fashion is the loudest form of self-expression. From Mumbai's bylanes to Delhi's urban jungle, we craft pieces that scream individuality, rebellion, and pure style.
+        </p>
+        <p class="about-text">
+          Every stitch tells a story of bold youth culture, pushing boundaries, and owning your identity without apology.
+        </p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="feature-icon"><i class="fas fa-medal"></i></div>
+            <span>Premium Quality</span>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+            <span>Free Shipping</span>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon"><i class="fas fa-rotate-left"></i></div>
+            <span>Easy Returns</span>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+            <span>Eco Friendly</span>
+          </div>
+        </div>
+        <a href="#new-arrivals" class="btn btn-primary">
+          <span>Shop Collection</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       NEWSLETTER SECTION
+       ============================================ -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-box reveal-scale">
+        <h3>JOIN THE VIBE</h3>
+        <p>Get early access to drops, exclusive deals, and street style inspiration straight to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email..." required id="newsletterEmail">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>LET'S CONNECT</h3>
+          <p>Got a question, feedback, or collab idea? Hit us up. We're always ready to vibe with our community.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="detail-icon"><i class="fas fa-location-dot"></i></div>
+              <div class="detail-text">
+                <h4>Visit Us</h4>
+                <p>42, MG Road, Bangalore, Karnataka 560001</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="detail-icon"><i class="fas fa-envelope"></i></div>
+              <div class="detail-text">
+                <h4>Email Us</h4>
+                <p>hello@trendvibe.in</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="detail-icon"><i class="fas fa-phone"></i></div>
+              <div class="detail-text">
+                <h4>Call Us</h4>
+                <p>+91 98765 43210</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form reveal-right">
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" placeholder="Your Name" required id="contactName">
+              </div>
+              <div class="form-group">
+                <input type="email" placeholder="Your Email" required id="contactEmail">
+              </div>
+            </div>
+            <div class="form-group">
+              <input type="text" placeholder="Subject" id="contactSubject">
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Your Message..." required id="contactMessage"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <div class="footer-logo">TREND <span>VIBE</span></div>
+          <p>India's boldest streetwear label. We don't follow trends — we set them. Own the street. Own your style.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#new-arrivals">New Arrivals</a></li>
+            <li><a href="#streetwear">Streetwear</a></li>
+            <li><a href="#accessories">Accessories</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Help -->
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Return & Exchange</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col footer-newsletter">
+          <h4>Stay in the Loop</h4>
+          <p>Subscribe for exclusive drops, style tips, and early access to sales.</p>
+          <form class="footer-newsletter-form" id="footerNewsletterForm">
+            <input type="email" placeholder="Your email..." required>
+            <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Trend Vibe. All rights reserved. Made with <i class="fas fa-heart" style="color: var(--deep-red);"></i> in India.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
