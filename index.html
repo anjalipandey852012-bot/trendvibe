@@ -596,6 +596,82 @@
     </div>
   </footer>
 
+  <!-- ============================================
+       CHATBOT POPUP WIDGET
+       ============================================ -->
+  <div id="chatbot-widget">
+    <!-- Chatbot Toggle Button -->
+    <button id="chatbot-toggle" aria-label="Open Chat" title="Chat with us">
+      <span class="chatbot-icon-open">
+        <i class="fas fa-comments"></i>
+      </span>
+      <span class="chatbot-icon-close" style="display:none;">
+        <i class="fas fa-times"></i>
+      </span>
+      <span class="chatbot-pulse"></span>
+    </button>
+
+    <!-- Chatbot Container -->
+    <div id="chatbot-container" class="chatbot-hidden">
+      <div class="chatbot-header">
+        <div class="chatbot-header-info">
+          <div class="chatbot-avatar">
+            <i class="fas fa-robot"></i>
+          </div>
+          <div>
+            <h4>Trend Vibe Assistant</h4>
+            <span class="chatbot-status"><span class="status-dot"></span> Online</span>
+          </div>
+        </div>
+        <button id="chatbot-close" aria-label="Close Chat"><i class="fas fa-times"></i></button>
+      </div>
+      <iframe
+        src="https://www.chatbase.co/chatbot-iframe/q_zoKyY3A-YoHb317Eaco"
+        width="100%"
+        style="height: 100%; border: none;"
+        frameborder="0"
+        allow="microphone"
+      ></iframe>
+    </div>
+  </div>
+
+  <!-- Chatbot Widget Script -->
+  <script>
+    (function() {
+      const toggle = document.getElementById('chatbot-toggle');
+      const container = document.getElementById('chatbot-container');
+      const closeBtn = document.getElementById('chatbot-close');
+      const iconOpen = toggle.querySelector('.chatbot-icon-open');
+      const iconClose = toggle.querySelector('.chatbot-icon-close');
+
+      function openChat() {
+        container.classList.remove('chatbot-hidden');
+        container.classList.add('chatbot-visible');
+        iconOpen.style.display = 'none';
+        iconClose.style.display = 'flex';
+        toggle.classList.add('active');
+      }
+
+      function closeChat() {
+        container.classList.remove('chatbot-visible');
+        container.classList.add('chatbot-hidden');
+        iconOpen.style.display = 'flex';
+        iconClose.style.display = 'none';
+        toggle.classList.remove('active');
+      }
+
+      toggle.addEventListener('click', function() {
+        if (container.classList.contains('chatbot-visible')) {
+          closeChat();
+        } else {
+          openChat();
+        }
+      });
+
+      closeBtn.addEventListener('click', closeChat);
+    })();
+  </script>
+
   <!-- Main JavaScript -->
   <script src="script.js"></script>
 </body>
